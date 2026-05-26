@@ -1,0 +1,7 @@
+# Constitution.md - Princípios Inegociáveis do Projeto
+
+* **Segurança de Saúde Pública (Prioridade 1):** O foco absoluto do pipeline é a redução drástica de Falsos Positivos na Classe 1 (Água Potável), garantindo que água contaminada jamais seja classificada como segura.
+* **Aparato de Execução Homologado:** O pipeline completo deve ser desenvolvido e executado exclusivamente através de um ambiente de Notebook Python (.ipynb), garantindo a segmentação clara entre as células de experimentação, visualização e modelagem.
+* **Isolamento Estrito do Conjunto de Testes:** O conjunto de testes não sofrerá nenhuma alteração estrutural ou ajuste paramétrico direto (proibido o uso de fit no teste). A simulação de nulos deve ser tratada como cenário real de falha de sensores e resolvida via propagação do transform do Pipeline.
+* **Origem de Dados Controlada:** O carregamento da base de dados original deve ser feito de forma programática e automatizada através da biblioteca oficial `kagglehub`, vedando a dependência de downloads manuais locais.
+* **Determinismo Absoluto:** Todas as operações que envolvam amostragem, quebra de dados (train_test_split) ou algoritmos estocásticos (SMOTE, XGBoost) devem usar uma semente fixa (`random_state`) para fins de auditabilidade acadêmica.
